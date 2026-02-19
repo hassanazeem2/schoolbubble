@@ -2,6 +2,12 @@
 
 **Your academic command center.** A desktop app that connects to your school LMS and shows courses, assignments, and grades in one bubbly dashboard.
 
+<img width="2540" height="1698" alt="image" src="https://github.com/user-attachments/assets/0f293b3f-fdfe-4224-974a-9fc7fec47311" />
+<img width="1262" height="851" alt="Screenshot 2026-02-19 at 12 35 25 AM" src="https://github.com/user-attachments/assets/b0a3d2c2-08d2-4039-a1ab-381ac0b6964a" />
+
+
+
+
 Built with **Electron** + **React** + **TypeScript**.
 
 ---
